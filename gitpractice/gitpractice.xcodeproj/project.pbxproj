@@ -6,7 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1ED7311C30C95B1900FC97B4 /* Mohsin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED7311B30C95B1900FC97B4 /* Mohsin.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		1ED7311B30C95B1900FC97B4 /* Mohsin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mohsin.swift; sourceTree = "<group>"; };
 		46BA217530C830EC002DAC1A /* gitpractice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = gitpractice.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -32,6 +37,7 @@
 		46BA216C30C830EC002DAC1A = {
 			isa = PBXGroup;
 			children = (
+				1ED7311B30C95B1900FC97B4 /* Mohsin.swift */,
 				46BA217730C830EC002DAC1A /* gitpractice */,
 				46BA217630C830EC002DAC1A /* Products */,
 			);
@@ -119,6 +125,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1ED7311C30C95B1900FC97B4 /* Mohsin.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
